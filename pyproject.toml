@@ -46,7 +46,7 @@ dependencies = [
 
 [project.optional-dependencies]
 webhooks = [
-  "cryptography>=46,<51",
+  "cryptography>=46,<52",
   "httpx>=0.28.1,<1",
   "standardwebhooks>=1.1,<2",
 ]
@@ -70,7 +70,7 @@ build = [
 ]
 test = [
   "asyncpg>=0.31,<1",
-  "cryptography>=46,<51",
+  "cryptography>=46,<52",
   "fastmcp>=3.4.7,<5",
   "httpx>=0.28.1,<1",
   "pytest>=9,<10",
